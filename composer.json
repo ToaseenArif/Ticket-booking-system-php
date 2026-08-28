@@ -1,0 +1,19 @@
+{
+    "name": "wayfare/wayfare-booking",
+    "description": "Wayfare - Modern Transportation, Events, Attractions & Tour Guide Booking Platform in PHP",
+    "type": "project",
+    "require": {
+        "php": ">=8.1",
+        "symfony/mailer": "^7.1",
+        "symfony/mime": "^7.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "Symfony\\Component\\Mailer\\": "vendor/symfony/mailer/",
+            "Symfony\\Component\\Mime\\": "vendor/symfony/mime/",
+            "Symfony\\Contracts\\EventDispatcher\\": "vendor/symfony/event-dispatcher-contracts/",
+            "Psr\\EventDispatcher\\": "vendor/psr/event-dispatcher/",
+            "Psr\\Log\\": "vendor/psr/log/"
+        }
+    }
+}

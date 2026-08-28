@@ -1,0 +1,36 @@
+[2026-08-25 13:03:16] [Password Reset (atoaseen@gmail.com)] Extension missing: openssl
+[2026-08-25 13:06:17] [Booking (atoaseen@gmail.com / Ref: WF-BU-000024)] Extension missing: openssl
+[2026-08-25 13:08:04] [Booking (atoaseen@gmail.com / Ref: WF-BU-000025)] Extension missing: openssl
+[2026-08-26 06:47:07] [Newsletter (news_test_1787726827@example.com)] Extension missing: openssl
+[2026-08-26 06:47:07] [Booking (customer@example.com / Ref: WF-FL-000999)] Extension missing: openssl
+[2026-08-26 06:47:07] [Booking (eventfan@example.com / Ref: WF-EVT-PASSTEST)] Extension missing: openssl
+[2026-08-26 06:47:08] [Password Reset (pwd_test_1787726827@example.com)] Extension missing: openssl
+[2026-08-26 06:47:08] [Partner Application (kamran_partner@example.com)] Extension missing: openssl
+[2026-08-26 06:47:08] [Test Context] Simulated SMTP timeout error
+[2026-08-26 06:47:42] [Newsletter (news_test_1787726862@example.com)] Extension missing: openssl
+[2026-08-26 06:47:42] [Booking (customer@example.com / Ref: WF-FL-000999)] Extension missing: openssl
+[2026-08-26 06:47:42] [Booking (eventfan@example.com / Ref: WF-EVT-PASSTEST)] Extension missing: openssl
+[2026-08-26 06:47:43] [Password Reset (pwd_test_1787726862@example.com)] Extension missing: openssl
+[2026-08-26 06:47:43] [Partner Application (kamran_partner@example.com)] Extension missing: openssl
+[2026-08-26 06:47:43] [Test Context] Simulated SMTP timeout error
+[2026-08-26 09:32:19] [Booking (atoaseen@gmail.com / Ref: WF-BU-000026)] Extension missing: openssl
+[2026-08-26 09:33:30] [Password Reset (atoaseen@gmail.com)] Extension missing: openssl
+[2026-08-27 09:49:14] [Booking (atoaseen@gmail.com / Ref: WF-BU-000027)] Extension missing: openssl
+[2026-08-27 09:51:04] [Password Reset (atoaseen@gmail.com)] Extension missing: openssl
+[2026-08-27 11:18:47] [Booking (atoaseen@gmail.com / Ref: WF-GD-00003)] Extension missing: openssl
+[2026-08-27 12:24:40] [ERROR] [sendEmail (atoaseen@gmail.com | Subject: Wayfare Password Reset)] Unable to negotiate TLS encryption with SMTP server.
+[2026-08-27 12:25:19] [ERROR] [sendEmail (atoaseen@gmail.com | Subject: Wayfare Password Reset)] Unable to negotiate TLS encryption with SMTP server.
+[2026-08-27 13:51:05] [ERROR] [sendEmail (news_test_1787838662@example.com | Subject: Welcome to Wayfare Newsletter)] Could not authenticate to SMTP server "smtp.gmail.com" with user "your-email@gmail.com".
+[2026-08-27 13:51:09] [ERROR] [sendEmail (customer@example.com | Subject: Wayfare Booking Confirmed — WF-FL-000999)] Could not authenticate to SMTP server "smtp.gmail.com" with user "your-email@gmail.com".
+[2026-08-27 13:51:12] [ERROR] [sendEmail (eventfan@example.com | Subject: Wayfare Booking Confirmed — WF-EVT-PASSTEST)] Could not authenticate to SMTP server "smtp.gmail.com" with user "your-email@gmail.com".
+[2026-08-27 13:51:18] [ERROR] [sendEmail (pwd_test_1787838672@example.com | Subject: Wayfare Password Reset)] Could not authenticate to SMTP server "smtp.gmail.com" with user "your-email@gmail.com".
+[2026-08-27 13:51:21] [ERROR] [sendEmail (kamran_partner@example.com | Subject: Wayfare Partner Application Received)] Could not authenticate to SMTP server "smtp.gmail.com" with user "your-email@gmail.com".
+[2026-08-27 13:51:21] [ERROR] [Test Context] Simulated SMTP timeout error with secret_pass=***
+[2026-08-27 14:30:55] [ERROR] [sendEmail (atoaseen@gmail.com | Subject: Wayfare Booking Confirmed — WF-BU-000028)] Could not authenticate to SMTP server "smtp.gmail.com" with user "your-email@gmail.com".
+[2026-08-28 07:23:25] [ERROR] [sendEmail (atoaseen@gmail.com | Subject: Wayfare Password Reset)] Could not authenticate to SMTP server "smtp.gmail.com" with user "your-email@gmail.com".
+[2026-08-28 07:25:42] [ERROR] [sendEmail (atoaseen@gmail.com | Subject: Wayfare Password Reset)] Could not authenticate to SMTP server "smtp.gmail.com" with user "your-email@gmail.com".
+[2026-08-28 07:33:46] [ERROR] [sendEmail (atoaseen@gmail.com | Subject: Wayfare Password Reset)] Could not authenticate to SMTP server "smtp.gmail.com" with user "your-email@gmail.com".
+[2026-08-28 13:34:06] [ERROR] [sendEmail (ghsbinance@gmail.com | Subject: Welcome to Wayfare Newsletter)] Expected response code "250" but got code "530": 530-5.7.0 Authentication Required. For more information, go to
+530 5.7.0  https://support.google.com/accounts/troubleshooter/2402620. 5b1f17b1804b1-49b4c3211e1sm123855815e9.9 - gsmtp
+[2026-08-28 14:07:08] [ERROR] [sendEmail (ghsbinance@gmail.com | Subject: Welcome to Wayfare — Your Travel Account is Ready 🎉)] Expected response code "250" but got code "530": 530-5.7.0 Authentication Required. For more information, go to
+530 5.7.0  https://support.google.com/accounts/troubleshooter/2402620. 5b1f17b1804b1-49b9266d45esm33141625e9.2 - gsmtp
