@@ -7,7 +7,6 @@ if (!is_logged_in()) {
     header('Location: signin.php');
     exit;
 }
-
 $cancel_message = '';
 $cancel_error   = '';
 $active_tab     = $_GET['tab'] ?? 'transport';
